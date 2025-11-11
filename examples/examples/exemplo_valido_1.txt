@@ -1,0 +1,5 @@
+my $x = 10;
+my $y = 20;
+if ($x < $y) {
+    print("x é menor que y");
+}

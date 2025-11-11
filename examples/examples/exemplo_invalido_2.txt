@@ -1,0 +1,6 @@
+my $n = 10;
+if ($n == 10)
+    print("Sem ponto e vírgula")
+else {
+    print("ok");
+}

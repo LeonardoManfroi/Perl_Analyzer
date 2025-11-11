@@ -1,0 +1,8 @@
+my $color = "red";
+my $other = "blue";
+
+if ($color == $other) {
+    print("As cores são iguais");
+} else {
+    print("As cores são diferentes");
+}
